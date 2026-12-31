@@ -6,7 +6,7 @@ export const profile = {
   location: "Hanoi, Vietnam",
   email: "nguyent.nam.97@gmail.com",
   linkedin: "https://www.linkedin.com/in/nathannguyen-fullstack",
-  github: "https://github.com/n-namnt",
+  github: "https://github.com/nathannguyen-fullstack",
   cv: "/Nathan-Nguyen-CV.pdf",
   intro:
     "I turn messy business problems into products people use every day — owning the full journey from requirements and architecture to code, deployment and delivery.",

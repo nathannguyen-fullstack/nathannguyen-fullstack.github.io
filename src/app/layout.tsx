@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://n-namnt.github.io"),
+  metadataBase: new URL("https://nathannguyen-fullstack.github.io"),
   title: "Nathan Nguyen — Senior Full-Stack Engineer & Technical PM",
   description:
     "Senior Full-Stack Engineer and Technical Product Manager in Hanoi. Next.js, React, .NET, NestJS, Flutter, Microservices. Healthcare, education, HRM, CRM and AI products.",
